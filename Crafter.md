@@ -19,13 +19,13 @@ If two Crafters are part of the same operation (i.e. they are codependent), the 
 ### Linking with Multiple Recipes
 
 If Crafter A with three recipes is linked to another Crafter B with just one recipe:
-* The first recipes of A and B are linked
-* The second recipe of A is not linked
-* The third recipe of A is not linked
+* The first recipes of A and B are linked.
+* The second recipe of A is not linked.
+* The third recipe of A is not linked.
 
 If Crafter B contains two recipes:
-* The first recipes of A and B are linked
-* The second recipes of A and B are linked
+* The first recipes of A and B are linked.
+* The second recipes of A and B are linked.
 * The third recipe of A is not linked.
 
 In conclusion, only recipes with the same index are linked.
