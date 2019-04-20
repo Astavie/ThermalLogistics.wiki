@@ -12,3 +12,5 @@ _Recipe of the Distributor_
 * 1 Comparator
 * 2 Ingots (Iron, Invar, Electrum, Signalum, Enderium)
 * 1 Servo (Basic, Hardened, Reinforced, Signalum, Resonant)
+
+Distributors can be upgraded in a crafting grid in combination with a higher tier ingot.
