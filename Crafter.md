@@ -16,7 +16,23 @@ _Example of a Reinforced Crafter with 3 distinct recipes. This Crafter is attach
 
 If two Crafters are part of the same operation (i.e. they are codependent), the two should be linked. Linking is done using a [[Network Manager]] in linking mode. Crafters can be linked to infinite other Crafters. If one Crafter gets a request, all linked Crafters will also be activated.
 
-Only recipes of the same index are linked. If Crafter A with three recipes is linked to another Crafter B with just one recipe, only the first recipe of Crafter A is linked with Crafter B. If Crafter B contains two recipes, the first recipes of A and B are linked, the second recipes of A and B are linked, and the third recipe of A is not linked.
+### Linking with Multiple Recipes
+
+If Crafter A with three recipes is linked to another Crafter B with just one recipe:
+* The first recipes of A and B are linked
+* The second recipe of A is not linked
+* The third recipe of A is not linked
+
+If Crafter B contains two recipes:
+* The first recipes of A and B are linked
+* The second recipes of A and B are linked
+* The third recipe of A is not linked.
+
+In conclusion, only recipes with the same index are linked.
+
+![Diagram of the second situation](http://g2f.nl/0j2x6vl)
+
+_Diagram of two linked Crafters. The blue lines represent recipes that are linked._
 
 ### Recipe
 
