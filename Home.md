@@ -1,1 +1,1 @@
-Welcome to the Thermal Logistics wiki!
+Welcome to the Thermal Logistics wiki! You can click on links in the sidebar for more information.
