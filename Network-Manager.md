@@ -4,7 +4,7 @@ The Network Manager is a tool which has two modes: monitoring and linking. By de
 
 ### Monitoring
 
-When right-clicked on the end of an item duct, a Network Manager set to Monitoring will tell you which items are travelling to that ending.
+When right-clicked on the end of an itemduct, a Network Manager set to Monitoring will tell you which items are travelling to that ending.
 
 ### Linking
 
