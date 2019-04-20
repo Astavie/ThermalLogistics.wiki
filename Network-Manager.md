@@ -19,4 +19,4 @@ _Recipe of the Network Manager_
 * 6 Iron Nuggets
 * 1 Redstone Torch
 * 1 Tool Casing
-* 1 Sulphur
+* 1 Sulfur
