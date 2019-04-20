@@ -1,6 +1,6 @@
 ### Summary
 
-The Distributor is the smart version of the Servo from Thermal Dynamics. It extracts items from the inventory it is attached to and attempts to send it somewhere else. Unlike the Servo, the Distributor prioritises filters. If an item fits in a filter, it tries to send it there first.
+The Distributor is the smart version of the Servo from Thermal Dynamics. It extracts items from the inventory it is attached to and attempts to send it somewhere else. Unlike the Servo, the Distributor will not attempt to send items to itself and will prioritises filters. If an item fits in a filter, it tries to send it there first.
 
 ### Recipe
 
