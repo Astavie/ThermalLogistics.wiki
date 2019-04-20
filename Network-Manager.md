@@ -2,11 +2,11 @@
 
 The Network Manager is a tool which has two modes: monitoring and linking. By default, the mode is set to monitoring, but it can be switched using a hotkey ('V' by default).
 
-**Monitoring**
+### Monitoring
 
 When right-clicked on the end of an item duct, a Network Manager set to Monitoring will tell you which items are travelling to that ending.
 
-**Linking**
+### Linking
 
 When set to Linking, a Network Manager is capable of linking two [[Crafters]] by right-clicking them both. This will signify that these Crafters are part of the same operation: if one Crafter gets a request, both Crafters will supply themselves with the necessary items.
 
