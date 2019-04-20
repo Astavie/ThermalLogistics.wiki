@@ -6,6 +6,9 @@ The Distributor is the smart version of the Servo from Thermal Dynamics. It extr
 
 ![Distributor Recipe](http://g2f.nl/01ev4pm)
 
-_Recipe of the Basic Distributor_
+_Recipe of the Distributor_
 
-Replace the Iron Ingot and Basic Servo with higher tier items to craft the higher tier Distributors. Distributors can also be upgraded in a crafting grid with an ingot of a higher tier.
+* 2 Iron Nuggets
+* 1 Comparator
+* 2 Ingots (Iron, Invar, Electrum, Signalum, Enderium)
+* 1 Servo (Basic, Hardened, Reinforced, Signalum, Resonant)
