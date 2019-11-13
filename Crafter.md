@@ -43,6 +43,6 @@ _Recipe of the Crafter_
 * 2 Iron Nuggets
 * 1 Crafting Table
 * 2 Ingots (Iron, Invar, Electrum, Signalum, Enderium)
-* 1 Servo (Basic, Hardened, Reinforced, Signalum, Resonant)
+* 1 Retriever (Basic, Hardened, Reinforced, Signalum, Resonant)
 
 Crafters can be upgraded in a crafting grid in combination with a higher tier ingot.
