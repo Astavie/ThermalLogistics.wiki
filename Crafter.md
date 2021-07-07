@@ -12,7 +12,7 @@ Crafters have a whole bunch of functionality, so let's take them one step at a t
 
 ![Basic Crafter GUI](https://user-images.githubusercontent.com/7745457/124737810-9c55a600-df18-11eb-853b-f2d7359fee20.png)
 
-In the basic crafter, you will be able to see two buttons: the link button and the enable/disable button. Instead of using Redstone Control, crafters are enabled and disabled with a simple button. This is so you can easily disable and enable all crafters linked to each other at the same time.
+In the Basic Crafter, you will be able to see two buttons: the link button and the enable/disable button. Instead of using Redstone Control, crafters are enabled and disabled with a simple button. This is so you can easily disable and enable all crafters linked to each other at the same time.
 
 If two Crafters are part of the same operation (i.e. they are codependent), the two should be linked. Linking is done by clicking on the link button with your [[Network Manager]]. Crafters can be linked to infinite other Crafters. If one Crafter gets a request, all linked Crafters will also be activated. If you need to link a whole bunch of recipes at once, there is also a “bulk linking mode” on the Network Manager that  will link the 1st recipe of crafter A to the 1st recipe of crafter B, the 2nd recipe of A to the 2nd recipe of B, etc.
 
