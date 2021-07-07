@@ -1,10 +1,8 @@
-
-
 ### Summary
 
 The Terminal is a block that can request items from your network. When attached to an itemduct, it can see all items available from that duct. To be able to request items, you need to insert a [[Requester]] into the requester slot. If an item is requested, it will travel to the internal inventory of the Terminal. If an item is not available, the Terminal will attempt to craft it using a [[Crafter]].
 
-![image](https://user-images.githubusercontent.com/7745457/124736802-a7f49d00-df17-11eb-9964-cb6d556c6258.png)
+![Terminal GUI](https://user-images.githubusercontent.com/7745457/124736802-a7f49d00-df17-11eb-9964-cb6d556c6258.png)
 
 ### Crafting Tab
 
@@ -16,7 +14,7 @@ To the right of the Requester slot are the list of items currently being request
 
 ### Recipe
 
-![Terminal Recipe](http://g2f.nl/00dpaw9)
+![Terminal Recipe](https://user-images.githubusercontent.com/7745457/124737090-edb16580-df17-11eb-9f35-1fb3d9849d18.png)
 
 _Recipe of the Terminal_
 
