@@ -4,7 +4,7 @@ The Distributor is the smart version of the Servo from Thermal Dynamics. It extr
 
 ### Recipe
 
-![Distributor Recipe](http://g2f.nl/01ev4pm)
+![Distributor Recipe](https://user-images.githubusercontent.com/7745457/124737232-09b50700-df18-11eb-9228-280fae326cf8.png)
 
 _Recipe of the Distributor_
 
