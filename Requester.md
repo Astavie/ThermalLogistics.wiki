@@ -4,7 +4,7 @@ The Requester is the smart version of the Retriever from Thermal Dynamics. It ex
 
 ### Recipe
 
-![Requester Recipe](http://g2f.nl/09r5pwu)
+![Requester Recipe](https://user-images.githubusercontent.com/7745457/124737528-53055680-df18-11eb-960b-e49575bc748f.png)
 
 _Recipe of the Requester_
 
