@@ -1,6 +1,6 @@
 ### Summary
 
-If a [[Requester]] or [[Terminal]] want an item that is not available in the network, they can enlist the help of a Crafter. Crafters pull inputs from the network into the adjacent inventory and wait for it to craft an output. This output is then sent to the Requester or Terminal. Crafters can also request from each other recursively.
+If a [[Requester]] or [[Terminal]] wants an item that is not available in the network, they can enlist the help of a Crafter. Crafters pull inputs from the network into the adjacent inventory and wait for it to craft an output. This output is then sent to the Requester or Terminal. Crafters can also request from each other recursively.
 
 ### Configuration
 
