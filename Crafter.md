@@ -36,7 +36,7 @@ Finally, there is sometimes the problem that a Crafter sends too much of one ite
 
 ### Recipe
 
-![Crafter Recipe](http://g2f.nl/05169tm)
+![Crafter Recipe](https://user-images.githubusercontent.com/7745457/124740072-b6908380-df1a-11eb-9a09-ff245c32926b.png)
 
 _Recipe of the Crafter_
 
