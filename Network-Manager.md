@@ -12,7 +12,7 @@ When set to Linking, a Network Manager is capable of linking two [[Crafters|Craf
 
 ### Recipe
 
-![Network Manager Recipe](http://g2f.nl/0r8g170)
+![Network Manager Recipe](https://user-images.githubusercontent.com/7745457/124737432-3c5eff80-df18-11eb-99fc-0ada35f4eeae.png)
 
 _Recipe of the Network Manager_
 
